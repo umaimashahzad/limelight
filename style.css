@@ -1,0 +1,43 @@
+h1{
+    text-align: center;
+    border: 2px solid black;
+    background-color: black;
+    color: white;
+}
+ul{
+   text-align: center;
+   background-color: black;
+
+}
+li{
+    display: inline-block;
+    color: white;
+    padding: 7px;
+}
+.div-2{
+     border: 2px solid black;
+}
+img{
+    width: 100%;
+}
+h2{
+    text-align: center;
+}
+.all-div{
+    display: flex;
+}
+.inner-div{
+    width: 600px;
+    height: 700px;
+    border: 2px;
+    padding: 10px;
+}
+p{
+    text-align: center;
+    
+}
+#red-color{
+    color: red;
+}
+
+
